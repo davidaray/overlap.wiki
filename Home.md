@@ -28,7 +28,7 @@ For questions 3 and 4, raw sequence read data and a genome assembly is available
 
 ### 3. (10 pts)
 
-Create a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/data`. Copy the raw read data in the directory you just created. A) Tell me the tool and commands I likely used to get the data for you. B) Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). Provide the answers/results for A and B in the Word file you will turn in on Friday. All other results from your work should be visible to me in the directory you created. 
+Create a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/data`. Copy the raw read data in the directory you just created. Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). Provide the answers/results in the Word file you will turn in on Friday. All other results from your work should be visible to me in the directory you created. 
 
 ### 4. (10 pts)
 
@@ -40,11 +40,11 @@ Create a directory at `/lustre/work/<eraider>/exam3/question5`. Copy the genome 
 
 ### 6. (10 pts)
 
-Assembly a bacterial genome.
+Create a directory at `/lustre/work/<eraider>/exam3/question6`. Obtain the raw sequence data for this organism directly from the Short Read Archive (SRA) at NCBI using tools from earlier exercises in the class. The SRA IDs for the data are SRR8482575 and SRR8494924. The data should be deposited in the question6 directory to use for the rest of this question. Now, use Unicycler to assemble the genome of this organism. Take note, some of the data are paired-end Illumina data. Other data are long-read Nanopore sequence reads. You'll need to know the difference to get it to work. In your Word document, identify the organism whose genome you just assembled and explain how you got your answer.  All of the files you generated should be visible when I examine the directory you created for this problem.
 
 ### 7. (10 pts)
 
-Assembly a small eukaryotic genome
+Create a directory at `/lustre/work/<eraider>/exam3/question7`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/plasmodium`. Copy the raw read data in the directory you just created.  Now, use Abyss to assemble the genome of this organism. Take note, all of the data are paired-end Illumina data. In your Word document, paste the genome statistics from abyss-fac for this assembly.  All of the files you generated should be visible when I examine the directory you created for this problem.
 
 ### 8. (10 pts)
 
