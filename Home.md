@@ -28,7 +28,7 @@ For questions 3 and 4, raw sequence read data and a genome assembly is available
 
 ### 3. (10 pts)
 
-Create a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/data`. Copy the raw read data in the directory you just created. Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). Provide the answers/results in the Word file you will turn in on Friday. All other results from your work should be visible to me in the directory you created. 
+Create a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/data`. Copy the raw read data in the directory you just created. Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). Provide the answers/results in the Word file you will turn in on Friday. Include screenshots of the histograms for each k-mer. All other results from your work should be visible to me in the directory you created. 
 
 ### 4. (10 pts)
 
