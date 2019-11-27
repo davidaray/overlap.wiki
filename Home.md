@@ -14,29 +14,23 @@ _Graduate students are responsible for addressing all but one of the *'d questio
 
 ### 1. (10 pts) 
 
-In class, three major sequencing platforms were discussed in class that make use of sequencing by synthesis. In other words, they build DNA polymers as part of the sequencing process. 
-
-*Assuming you already have a sequencing library (a set of fragments that's ready to be put on the machine and subjected to sequencing), describe the way each of those platforms works to identify the order of bases in any given fragment from that library.
-
-*A fourth platform was also described that does not use sequencing by synthesis. How does that one work? 
+In class, three major sequencing platforms were discussed in class that make use of sequencing by synthesis. In other words, they build DNA polymers as part of the sequencing process. **A)** Assuming you already have a sequencing library (a set of fragments that's ready to be put on the machine and subjected to sequencing), describe the way each of those platforms works to identify the order of bases in any given fragment from that library. **B)** A fourth platform was also described that does not use sequencing by synthesis. How does that one work? 
 
 ### 2. (10 pts)
 
 Same rules as before with regard to my grandmother. In 300 words or fewer, explain what RADSeq is and how it works in terms I would understand. During that second explanation, makes sure to include a mention of how sequencing depth makes a difference in interpreting the data.
 
-For questions 3 and 4, raw sequence read data and a genome assembly is available from this paper (https://www.g3journal.org/content/9/9/2791) describing the de novo assembly of a moss genome. 
-
 ### 3. (10 pts)
 
-THIS DOES NOT WORK BECAUSE OF THE COMPLEXITY OF THE GENOME. NEED to SWITCH TO a VIRUSCreate a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/moss_raw_data`. Copy the raw read data in the directory you just created. Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). Provide the answers/results in the Word file you will turn in on Friday. Include screenshots of the histograms for each k-mer. NOTE that on the GenomeScope page there are boxes that need to be filled our properly to get the correct results. All other results from your work should be visible to me in the directory you created. 
+Create a directory at `/lustre/work/<eraider>/exam3/question3`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/moss_raw_data`. Copy the raw read data in the directory you just created. Use jellyfish to estimate the genome size for this organism. Do this using three different k-mer sizes, k=27, k=33, and k=65). **A)** Provide the answers/results in the Word file you will turn in on Friday. Include screenshots of the histograms for each k-mer. **B)** Investigate the sequencing reads in the .fq files you copied. How long are the sequencing reads? What does that suggest as far as the sequencing technology and the sequencing machine used? Explain your answers and how you got them. **C)** The data are from _Bacteroides fragilis_. Use NCBI to determine how your estimates compare to the actual genome size. NOTE that on the GenomeScope page there are boxes that need to be filled our properly to get the correct results. All other results from your work should be visible to me in the directory you created. 
 
 ### 4. (10 pts)
 
-Create a directory at `/lustre/work/<eraider>/exam3/question4`. Copy the genome assembly to that directory from where I've stored it, `/lustre/work/daray/exam3/moss_genome/VACF01.fa`. Enter that directory and use bowtie2 to index the genome. Afterward, map the reads from `/lustre/work/<eraider>/exam3/question3/`to the genome. Your output should be a SAM formatted file called VACF01.sam. A) Record the successful commands you used for these steps.  B) Use abyss-fac to get basic genome statistics for the genome. What is the assembly size? What is the N50? How does that compare to your estimates from the previous question? C) Use the head command and your knowledge of the SAM format to determine how far apart, on average, the reads mapped to the genome. Provide the answers/results for A, B, and C in the Word file you will turn in on Friday. All of the files you generated should be visible when I examine the directory you created for this problem.
+For questions 4, raw sequence read data and a genome assembly is available from this paper (https://www.g3journal.org/content/9/9/2791) describing a moss genome. Create a directory at `/lustre/work/<eraider>/exam3/question4`. Copy the genome assembly to that directory from where I've stored it, `/lustre/work/daray/exam3/moss_genome/VACF01.fa`. Enter that directory and use bowtie2 to index the genome. Afterward, map the reads from `/lustre/work/<eraider>/exam3/question3/`to the genome. Your output should be a SAM formatted file called VACF01.sam. **A)** Record the successful commands you used for these steps.  **B)** Use abyss-fac to get basic genome statistics for the genome. What is the assembly size? What is the N50? How does that compare to your estimates from the previous question? **C)** Use the head command and your knowledge of the SAM format to determine how far apart, on average, the reads mapped to the genome. Provide the answers/results for A, B, and C in the Word file you will turn in on Friday. All of the files you generated should be visible when I examine the directory you created for this problem.
 
 ### 5. (10 pts)
 
-Create a directory at `/lustre/work/<eraider>/exam3/question5`. Copy the genome assembly to that directory from where I stored it, `/lustre/work/daray/exam3/bat_genome/mMyo.fa`. Get some RADSeq data from another species of this genus by copying files 194091_mAus_L003_R1.fq and 194091_mAus_L003_R2.fq to the question5 directory. Now, use freebayes to identify variants in individual 194091 when its sequencing reads are mapped to only the first scaffold mMyo.fa genome assembly. That scaffold is called 'scaffold_m19_p_1'. There will be many files generated along the way but the final output should be a <whatever you name it>.vcf file.  Generate basic variant statistics for this .vcf file. A) How many SNPs with a quality score better than 40 were identified? B) How many indels with quality scores better than 40 were identified? C) I specifically asked you to only identify variants associated with the first scaffold. Why do you think I did that and how did you accomplish it? Provide the answers/results for A, B, C in the Word file you will turn in on Friday. All of the files you generated should be visible when I examine the directory you created for this problem.
+Create a directory at `/lustre/work/<eraider>/exam3/question5`. Copy the genome assembly to that directory from where I stored it, `/lustre/work/daray/exam3/bat_genome/mMyo.fa`. Get some RADSeq data from another species of this genus by copying files 194091_mAus_L003_R1.fq and 194091_mAus_L003_R2.fq to the question5 directory. Now, use freebayes to identify variants in individual 194091 when its sequencing reads are mapped to only the first scaffold mMyo.fa genome assembly. That scaffold is called 'scaffold_m19_p_1'. There will be many files generated along the way but the final output should be a <whatever you name it>.vcf file.  Generate basic variant statistics for this .vcf file. **A)** How many SNPs with a quality score better than 40 were identified? **B)** How many indels with quality scores better than 40 were identified? **C)** I specifically asked you to only identify variants associated with the first scaffold. Why do you think I did that and how did you accomplish it? Provide the answers/results for A, B, C in the Word file you will turn in on Friday. All of the files you generated should be visible when I examine the directory you created for this problem.
 
 ### 6. (10 pts)
 
@@ -50,10 +44,10 @@ Create a directory at `/lustre/work/<eraider>/exam3/question7`. I've used SRA to
 
 Annotate sentences from paper
 
-### 8. (10 pts)
+### 9. (10 pts)
 
 Genome annotation questions.
 
-### 9. (10 pts)
+### 10. (10 pts)
 
 There is a spreadsheet linked here (http://www.myweb.ttu.edu/daray/Genomics/fragment_lengths.xlsx) that lists the 171 contigs from a genome assembly and their lengths. Using the data in the spreadsheet, calculate the N50 for this genome assembly. Explain how you got your answer.
