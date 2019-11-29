@@ -34,7 +34,7 @@ _Graduate students are responsible for addressing all questions. Undergraduate s
 
 ### 1. (10 pts) 
 
-In class, three major sequencing platforms were discussed in class that make use of sequencing by synthesis. In other words, they build DNA polymers as part of the sequencing process. **A)** Assuming you already have a sequencing library (a set of fragments that's ready to be put on the machine and subjected to sequencing), describe the way each of those platforms works to identify the order of bases in any given fragment from that library. **B)** A fourth platform was also described that does not use sequencing by synthesis. How does that one work? 
+In class, three major sequencing platforms were discussed in class that make use of sequencing by synthesis. In other words, they build DNA polymerase as part of the sequencing process. **A)** Assuming you already have a sequencing library (a set of fragments that's ready to be put on the machine and subjected to sequencing), describe the way each of those platforms works to identify the order of bases in any given fragment from that library. **B)** A fourth platform was also described that does not use sequencing by synthesis. How does that one work? 
 
 ### 2. (10 pts)
 
