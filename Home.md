@@ -10,7 +10,7 @@ _### Special instructions for using HPCC. Because of the shutdown, the quanah no
 
 _Pay close attention to the instructions for each section. Make sure to address all parts of each._
 
-_Graduate students are responsible for addressing all but one of the *'d questions. Undergraduate students may choose not to respond to any two of the parts labeled with a *._
+_Graduate students are responsible for addressing all questions. Undergraduate students may choose not to respond to any one question. Please identify which question you're skipping._
 
 ### 1. (10 pts) 
 
@@ -38,20 +38,16 @@ Create a directory at `/lustre/work/<eraider>/exam3/question6`. Obtain the raw s
 
 ### 7. (10 pts)
 
-Create a directory at `/lustre/work/<eraider>/exam3/question7`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/plasmodium`. Copy the raw read data in the directory you just created.  Now, use Abyss to assemble the genome of this organism. Take note, all of the reads are paired-end Illumina data. **A)** In your Word document, paste the genome statistics from abyss-fac for this assembly.  All of the files you generated should be visible when I examine the directory you created for this problem.
+Create a directory at `/lustre/work/<eraider>/exam3/question7`. I've used SRA toolkit to retrieve the raw data and save it to one of my directories `/lustre/work/daray/exam3/plasmodium`. Copy the raw read data in the directory you just created.  Now, use Abyss to assemble the genome of this organism. Use the k-mer of you your choice for your assembly but explain why you chose the one you did. Take note, all of the reads are paired-end Illumina data. **A)** In your Word document, paste the genome statistics from abyss-fac for this assembly.  NOTE: If you plan to modify the qsub script we used for the abyss assemblies in class, you'll need to modify the first several lines of the script to match the ivy/hrothgar nodes rather than the quanah nodes. All of the files you generated should be visible when I examine the directory you created for this problem.
 
 ### 8. (10 pts)
 
-Annotate sentences from paper
+A .vcf file from 23&Me can be found in /lustre/work/daray/exam3/snpdata. Examine that file and answer the following questions. **A)** For this individual, what is the ID of the SNP at position 752721 on chromosome 1. What is the genotype at this position in the human reference assembly vs. the genotype of this person? Use https://www.snpedia.com/index.php/SNPedia to investigate the SNP at this position and tell me what relationship this SNP has to human biology. **B)** Find SNP rs4402960. What is this person's genotype at this position? Where does this SNP lie in the human genome? What does this genotype suggest for this person's likelihood of developing diabetes?
 
 ### 9. (10 pts)
 
-Genome annotation questions.
+You have just assembled a previously unexamined eukaryotic genome, how would you go about identifying all protein coding genes that exist in that genome? Assume you have no limit on funding. Be complete but concise in your answer.
 
 ### 10. (10 pts)
 
 There is a spreadsheet linked here (http://www.myweb.ttu.edu/daray/Genomics/fragment_lengths.xlsx) that lists the 171 contigs from a genome assembly and their lengths. Using the data in the spreadsheet, calculate the N50 for this genome assembly. Explain how you got your answer.
-
-### 11. (10 pts)
-
-SNP array question
